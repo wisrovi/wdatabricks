@@ -1,6 +1,7 @@
 from .core.connection import ConnectionManager
 from .core.repository import WDatabricks
 from .builders.query_builder import QueryBuilder
+from .models.forensic import ForensicModel
 from .exceptions import (
     WDatabricksError,
     ConnectionError,
@@ -9,12 +10,13 @@ from .exceptions import (
     TransactionError,
 )
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 __all__ = [
     "WDatabricks",
     "QueryBuilder",
     "ConnectionManager",
+    "ForensicModel",
     "WDatabricksError",
     "ConnectionError",
     "QueryError",
