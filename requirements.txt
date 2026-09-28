@@ -1,3 +1,4 @@
-loguru
-tomli
-setuptools
+pydantic>=2.0.0
+loguru>=0.7.0
+click>=8.0.0
+databricks-sql-connector>=2.0.0
