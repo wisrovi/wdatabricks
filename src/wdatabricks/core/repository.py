@@ -5,8 +5,13 @@ from ..types.sql_types import get_sql_type
 
 
 class WDatabricks:
-    def __init__(self, connection_manager: Optional[ConnectionManager] = None):
+    def __init__(
+        self,
+        connection_manager: Optional[ConnectionManager] = None,
+        forensic: bool = False,
+    ):
         self._cm = connection_manager or ConnectionManager.get_instance()
+        self.forensic = forensic
 
     @property
     def connection_manager(self) -> ConnectionManager:
