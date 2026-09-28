@@ -11,6 +11,23 @@
 
 High-level Python ORM library providing a clean, type-safe interface for Databricks SQL operations using Pydantic models for schema definition.
 
+## Key Technologies & Dependencies
+
+`wdatabricks` is built on modern, cloud-native SQL database standards:
+- **Databricks SQL Connector**: Official Python driver for Delta Lake & Spark SQL warehouses.
+- **Pydantic (v2)**: Data model definitions and runtime validation.
+- **Pytest**: Automated test suite execution.
+
+---
+
+## Enterprise Forensic Audit & Multi-Table Management
+
+`wdatabricks` includes an automated ghost table system for forensic audit logging (`_forensic_audit_log`).
+
+- **Disabled by default**: Set `forensic=True` on `WDatabricks(connection_manager=cm, forensic=True)` to enable automatic audit logging across managed tables.
+- **Delta Lake Audit Trails**: Records every mutation with pre-change (`before`) and post-change (`after`) JSON snapshots.
+- **Zero Schema Pollution**: Ghost audit tables are kept isolated per schema.
+
 ## Key Features
 
 - **Pydantic Integration** - Define database schema using Pydantic models
